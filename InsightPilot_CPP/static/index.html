@@ -1,0 +1,14 @@
+<!doctype html><html><head>
+<meta charset='utf-8'/><meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>InsightPilot C++</title>
+<script src='https://cdn.plot.ly/plotly-latest.min.js'></script>
+<link rel='stylesheet' href='/static/style.css'/>
+</head><body>
+<div class='container'><h1>InsightPilot (C++)</h1>
+<div class='card'><label>Upload CSV</label><input id='file' type='file' accept='.csv'/>
+<label>Question</label><textarea id='q' placeholder='e.g. Show revenue by region'></textarea>
+<button id='go'>Analyze</button></div>
+<div class='card'><h3>Summary</h3><pre id='summary'></pre></div>
+<div class='card'><h3>Chart</h3><div id='chart'></div></div>
+</div>
+<script src='/static/plot.js'></script></body></html>
